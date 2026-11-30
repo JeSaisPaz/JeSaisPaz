@@ -1,4 +1,4 @@
-# Hi there, I'm Louis.
+# Hi there, I'm REDACTED.
 **Third-year Industrial Computer Science Major**  
 **C & Java Specialist** | **Interested in C++, Assembly, and Industrial Automation Programming (Schneider Electric)**  
 **DevOps & Automation Enthusiast** | **Linux User (Fedora, Mint & Arch principally)**  
@@ -14,5 +14,3 @@
 | **DevOps** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) ![Podman](https://img.shields.io/badge/-Podman-892CA0?logo=podman&logoColor=white) ![Portainer](https://img.shields.io/badge/-Portainer-13BEF9?logo=portainer&logoColor=white) ![Traefik](https://img.shields.io/badge/-Traefik-24A1C1?logo=traefikproxy&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/-Ansible-EE0000?logo=ansible&logoColor=white) |
 | **Tools & Systems** | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?logo=powershell&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white) ![.NET](https://img.shields.io/badge/-.NET-512BD4?logo=dotnet&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black) *(Fedora, Mint, Arch)* |
 ---
-### 📬 Contact Me  
-📧 [boutrylouiscsag@gmail.com](mailto:boutrylouiscsag@gmail.com)
